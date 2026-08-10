@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "home": "Home",
+    "cv": "Résumé",
+    "projects": "Projects",
+    "publications": "Publications",
+    "certificates": "Certificates"
+  },
+  "cv": {
+    "title": "Résumé",
+    "subtitle": "My full résumé. You can also download the PDF.",
+    "download": "Download PDF",
+    "openTab": "Open in new tab",
+    "unavailable": "Résumé unavailable at the moment.",
+    "unavailableHint": "The PDF will show here as soon as it is available."
+  },
+  "home": {
+    "graphTitle": "Knowledge Map",
+    "graphSubtitle": "Areas and subareas connected to my projects and publications.",
+    "featuredProjects": "Featured Projects",
+    "seeAllProjects": "See all projects",
+    "education": "Education",
+    "languages": "Languages",
+    "contact": "Contact"
+  },
+  "graph": {
+    "view": "View",
+    "kind": {
+      "project": "Project",
+      "publication": "Publication",
+      "certificate": "Certificate"
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "A selection of the main projects I have built.",
+    "featured": "Featured",
+    "all": "Other repositories",
+    "empty": "No projects registered yet.",
+    "code": "Code",
+    "demo": "Demo"
+  },
+  "publications": {
+    "title": "Publications",
+    "subtitle": "Articles, abstracts and published work.",
+    "empty": "No publications registered yet.",
+    "readMore": "Open publication"
+  },
+  "certificates": {
+    "title": "Certificates",
+    "subtitle": "Completed courses and certifications.",
+    "empty": "No certificates registered yet.",
+    "view": "View certificate",
+    "close": "Close",
+    "download": "Download PDF"
+  },
+  "common": {
+    "language": "Language",
+    "theme": "Theme",
+    "toggleTheme": "Toggle light/dark theme",
+    "present": "present",
+    "notFoundTitle": "Page not found",
+    "notFoundText": "The page you are looking for does not exist.",
+    "backHome": "Back to home"
+  },
+  "footer": {
+    "builtWith": "Built with React, Vite and Tailwind CSS.",
+    "rights": "All rights reserved."
+  }
+}

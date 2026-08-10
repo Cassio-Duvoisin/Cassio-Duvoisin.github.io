@@ -1,0 +1,94 @@
+{
+  "fullName": "Cassio Vitor Duvoisin",
+  "citationName": "DUVOISIN, C. V.",
+  "email": "cassioduvoisin@gmail.com",
+  "lastUpdated": "2024-05-16",
+  "education": [
+    {
+      "degree": {
+        "pt": "Graduação",
+        "en": "Undergraduate"
+      },
+      "course": "Engenharia Mecatrônica",
+      "institution": "Universidade Federal de Santa Catarina",
+      "status": {
+        "pt": "Em andamento",
+        "en": "In progress"
+      },
+      "startYear": "2020"
+    },
+    {
+      "degree": {
+        "pt": "Ensino Médio",
+        "en": "High School"
+      },
+      "institution": "COC Balneário Camboriú",
+      "status": {
+        "pt": "Concluído",
+        "en": "Completed"
+      },
+      "startYear": "2017",
+      "endYear": "2019"
+    }
+  ],
+  "languages": [
+    {
+      "code": "PT",
+      "name": {
+        "pt": "Português",
+        "en": "Portuguese"
+      },
+      "reading": {
+        "pt": "Avançado",
+        "en": "Advanced"
+      },
+      "speaking": {
+        "pt": "Avançado",
+        "en": "Advanced"
+      },
+      "writing": {
+        "pt": "Avançado",
+        "en": "Advanced"
+      }
+    },
+    {
+      "code": "EN",
+      "name": {
+        "pt": "Inglês",
+        "en": "English"
+      },
+      "reading": {
+        "pt": "Avançado",
+        "en": "Advanced"
+      },
+      "speaking": {
+        "pt": "Intermediário",
+        "en": "Intermediate"
+      },
+      "writing": {
+        "pt": "Intermediário",
+        "en": "Intermediate"
+      }
+    },
+    {
+      "code": "DE",
+      "name": {
+        "pt": "Alemão",
+        "en": "German"
+      },
+      "reading": {
+        "pt": "Intermediário",
+        "en": "Intermediate"
+      },
+      "speaking": {
+        "pt": "Básico",
+        "en": "Basic"
+      },
+      "writing": {
+        "pt": "Intermediário",
+        "en": "Intermediate"
+      }
+    }
+  ],
+  "publications": []
+}

@@ -1,0 +1,110 @@
+{
+  "username": "Cassio-Duvoisin",
+  "fetchedAt": "2026-07-16T22:05:41.882Z",
+  "repos": [
+    {
+      "name": "Robotica_Tracao_Diferencial_e_Ackermann",
+      "fullName": "Cassio-Duvoisin/Robotica_Tracao_Diferencial_e_Ackermann",
+      "description": null,
+      "url": "https://github.com/Cassio-Duvoisin/Robotica_Tracao_Diferencial_e_Ackermann",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updatedAt": "2026-07-06T00:20:19Z"
+    },
+    {
+      "name": "eficem_telemetria_26-1",
+      "fullName": "Cassio-Duvoisin/eficem_telemetria_26-1",
+      "description": null,
+      "url": "https://github.com/Cassio-Duvoisin/eficem_telemetria_26-1",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "fork": true,
+      "archived": false,
+      "updatedAt": "2026-04-07T01:06:17Z"
+    },
+    {
+      "name": "MALA_Architecture_aadl",
+      "fullName": "Cassio-Duvoisin/MALA_Architecture_aadl",
+      "description": null,
+      "url": "https://github.com/Cassio-Duvoisin/MALA_Architecture_aadl",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updatedAt": "2024-09-03T00:20:27Z"
+    },
+    {
+      "name": "Aspirador_Autonomo",
+      "fullName": "Cassio-Duvoisin/Aspirador_Autonomo",
+      "description": "Repositório para Trabalho da Disciplina de Arquitetura de Software",
+      "url": "https://github.com/Cassio-Duvoisin/Aspirador_Autonomo",
+      "homepage": null,
+      "language": "C",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updatedAt": "2024-08-14T19:34:53Z"
+    },
+    {
+      "name": "Aurora_AI",
+      "fullName": "Cassio-Duvoisin/Aurora_AI",
+      "description": "Artificial Inteligence created at NASA´s Hackathon, to predict solar tempests.",
+      "url": "https://github.com/Cassio-Duvoisin/Aurora_AI",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updatedAt": "2023-10-09T01:09:43Z"
+    },
+    {
+      "name": "MasterMind",
+      "fullName": "Cassio-Duvoisin/MasterMind",
+      "description": "Object oriented programing work",
+      "url": "https://github.com/Cassio-Duvoisin/MasterMind",
+      "homepage": null,
+      "language": "C++",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updatedAt": "2023-10-04T12:28:49Z"
+    },
+    {
+      "name": "Data_Cience_Project",
+      "fullName": "Cassio-Duvoisin/Data_Cience_Project",
+      "description": null,
+      "url": "https://github.com/Cassio-Duvoisin/Data_Cience_Project",
+      "homepage": null,
+      "language": "R",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updatedAt": "2023-10-04T12:19:11Z"
+    },
+    {
+      "name": "Busca_Labirinto",
+      "fullName": "Cassio-Duvoisin/Busca_Labirinto",
+      "description": null,
+      "url": "https://github.com/Cassio-Duvoisin/Busca_Labirinto",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updatedAt": "2023-09-18T19:12:35Z"
+    }
+  ]
+}

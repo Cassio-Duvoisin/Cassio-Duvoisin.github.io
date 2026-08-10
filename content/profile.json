@@ -1,0 +1,19 @@
+{
+  "headline": {
+    "pt": "Estudante de Engenharia Mecatrônica · Robótica, Sistemas Embarcados e IA",
+    "en": "Mechatronics Engineering Student · Robotics, Embedded Systems and AI"
+  },
+  "bio": {
+    "pt": "Graduando em Engenharia Mecatrônica na UFSC, com interesse em robótica, sistemas embarcados, automação e inteligência artificial. Combino desenvolvimento de software e projetos de engenharia aplicada.",
+    "en": "Mechatronics Engineering undergraduate at UFSC, interested in robotics, embedded systems, automation and artificial intelligence. I combine software development with applied engineering projects."
+  },
+  "location": {
+    "pt": "Balneário Camboriú, SC — Brasil",
+    "en": "Balneário Camboriú, SC — Brazil"
+  },
+  "socials": [
+    { "type": "github", "url": "https://github.com/Cassio-Duvoisin" },
+    { "type": "email", "url": "mailto:cassioduvoisin@gmail.com" },
+    { "type": "lattes", "url": "http://lattes.cnpq.br/7075674377712571" }
+  ]
+}

@@ -1,0 +1,38 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+coverage
+*.tsbuildinfo
+
+# Editor / OS
+.DS_Store
+*.local
+.vscode/*
+!.vscode/extensions.json
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Playwright
+/test-results
+/playwright-report
+/blob-report
+/.playwright
+
+# PRIVACY: raw Lattes XML contains personal data (CPF, RG, address, phone, parents).
+# It must NEVER be committed to a public repo. The build parser reads it locally and
+# emits only a sanitized src/content/generated/lattes.json, which IS committed.
+data/lattes/*.xml
+
+# PRIVACY + SIZE: original certificate PDFs (some print the owner's CPF; two are ~63 MB).
+# Only the processed files in public/certificates/ (redacted + compressed) are published.
+documents/
+
+# Local environment overrides
+.env
+.env.local

@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+
+/*
+  Design tokens. Tailwind v4 reads these @theme variables and compiles utilities such as
+  `text-brand`, `bg-brand`, `from-brand` to `var(--color-brand)`. Overriding the variables
+  under `html.dark` re-themes the whole site from here.
+
+  Palette: neutral (grey/black) surfaces with a warm amber/orange accent (no blue).
+  - Light: near-black ink text, accent orange-700 (#c2410c) — dark enough to pass AA on white.
+  - Dark:  near-black surfaces + light grey text, brighter amber accent (#f59e0b) for contrast.
+  Typography: serif (Times New Roman) stack, applied site-wide.
+*/
+@theme {
+  --color-brand: #c2410c;
+  --color-brand-accent: #ea580c;
+  --color-ink: #171717;
+  --font-sans: 'Times New Roman', Times, Georgia, 'Nimbus Roman', serif;
+  --font-serif: 'Times New Roman', Times, Georgia, 'Nimbus Roman', serif;
+}
+
+/* Dark mode is driven by a `dark` class on <html> (toggled by useTheme). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Warm accent + greyscale surfaces for dark mode. */
+html.dark {
+  --color-brand: #f59e0b;
+  --color-brand-accent: #fbbf24;
+}
+
+:root {
+  color-scheme: light dark;
+}
+
+html {
+  font-family: var(--font-serif);
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #fafaf9;
+  color: var(--color-ink);
+}
+
+html.dark body {
+  background-color: #0a0a0a;
+  color: #e7e5e4;
+}

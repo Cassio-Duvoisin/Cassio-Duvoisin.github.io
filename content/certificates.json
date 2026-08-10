@@ -1,0 +1,132 @@
+[
+  {
+    "id": "pibic-demibav",
+    "title": {
+      "pt": "PIBIC — DEMIBAV: Demonstrador de Moldes para Injeção de Peças Plásticas",
+      "en": "PIBIC Research — DEMIBAV: Low-Volume Plastic Injection Mold Demonstrator"
+    },
+    "issuer": "UFSC — PROPESQ",
+    "date": "2024",
+    "file": "certificates/demibav-pibic.pdf",
+    "tags": ["moldes", "cad"]
+  },
+  {
+    "id": "pibic-instrumentacao-moldes",
+    "title": {
+      "pt": "PIBIC — Instrumentação de Moldes e Estudo de Ciclo de Vida",
+      "en": "PIBIC Research — Mold Instrumentation and Life-Cycle Study"
+    },
+    "issuer": "UFSC — PROPESQ",
+    "date": "2024",
+    "file": "certificates/instrumentacao-moldes-pibic.pdf",
+    "tags": ["instrumentacao", "sistemas-embarcados"]
+  },
+  {
+    "id": "artigo-sige",
+    "title": {
+      "pt": "Artigo — Aprendizado de Máquina no Monitoramento da Saúde Estrutural de Aeronaves",
+      "en": "Paper — Machine Learning for Aircraft Structural Health Monitoring"
+    },
+    "issuer": "XXVI SIGE — ITA/DCTA",
+    "date": "2024",
+    "file": "certificates/artigo-sige.pdf",
+    "tags": ["ia-ml", "ciencia-dados"]
+  },
+  {
+    "id": "sige-apresentacao",
+    "title": {
+      "pt": "Apresentação de Trabalho — XXVI SIGE",
+      "en": "Paper Presentation — XXVI SIGE"
+    },
+    "issuer": "ITA — DCTA",
+    "date": "2024",
+    "file": "certificates/sige-apresentacao.pdf",
+    "tags": ["ia-ml"]
+  },
+  {
+    "id": "hackathon-nasa",
+    "title": {
+      "pt": "Hackathon NASA Space Apps Challenge",
+      "en": "NASA Space Apps Challenge Hackathon"
+    },
+    "issuer": "NASA Space Apps Challenge",
+    "file": "certificates/hackathon-nasa-spaceapps.pdf",
+    "tags": ["ia-ml"]
+  },
+  {
+    "id": "workshop-ml-python",
+    "title": {
+      "pt": "Workshop — Machine Learning com Python",
+      "en": "Workshop — Machine Learning with Python"
+    },
+    "issuer": "UFSC",
+    "date": "2022-09",
+    "file": "certificates/machine-learning-python.pdf",
+    "tags": ["ia-ml", "programacao"]
+  },
+  {
+    "id": "curso-sistemas-operacionais",
+    "title": {
+      "pt": "Curso de Atualização em Sistemas Operacionais",
+      "en": "Refresher Course in Operating Systems"
+    },
+    "issuer": "UFSC",
+    "date": "2024-07",
+    "file": "certificates/curso-sistemas-operacionais.pdf",
+    "tags": ["programacao"]
+  },
+  {
+    "id": "botcem",
+    "title": {
+      "pt": "Equipe de Competição BOTCEM",
+      "en": "BOTCEM Competition Team"
+    },
+    "issuer": "UFSC — CTJ Joinville",
+    "date": "2022-11",
+    "file": "certificates/botcem.pdf",
+    "tags": ["robotica"]
+  },
+  {
+    "id": "etech-jr",
+    "title": {
+      "pt": "ETECH Jr. — Empresa Júnior",
+      "en": "ETECH Jr. — Junior Enterprise"
+    },
+    "issuer": "UFSC — Joinville",
+    "file": "certificates/etech-jr.pdf",
+    "tags": []
+  },
+  {
+    "id": "monitoria-2022-1",
+    "title": {
+      "pt": "Monitoria — Engenharia Mecatrônica (2022.1)",
+      "en": "Teaching Assistant — Mechatronics Engineering (2022.1)"
+    },
+    "issuer": "UFSC — PROGRAD",
+    "date": "2022",
+    "file": "certificates/monitoria-2022-1.pdf",
+    "tags": []
+  },
+  {
+    "id": "monitoria-2022-2",
+    "title": {
+      "pt": "Monitoria — Engenharia Mecatrônica (2022.2)",
+      "en": "Teaching Assistant — Mechatronics Engineering (2022.2)"
+    },
+    "issuer": "UFSC — PROGRAD",
+    "date": "2022",
+    "file": "certificates/monitoria-2022-2.pdf",
+    "tags": []
+  },
+  {
+    "id": "monitoria-2023-2",
+    "title": {
+      "pt": "Monitoria — Engenharia Mecatrônica (2023.2)",
+      "en": "Teaching Assistant — Mechatronics Engineering (2023.2)"
+    },
+    "issuer": "UFSC — PROGRAD",
+    "date": "2023",
+    "file": "certificates/monitoria-2023-2.pdf",
+    "tags": []
+  }
+]

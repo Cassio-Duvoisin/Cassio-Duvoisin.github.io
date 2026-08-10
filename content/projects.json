@@ -1,0 +1,53 @@
+[
+  {
+    "id": "eficem-telemetria",
+    "title": {
+      "pt": "Telemetria EFICEM",
+      "en": "EFICEM Telemetry"
+    },
+    "description": {
+      "pt": "Sistema de telemetria da equipe EFICEM: aquisição e transmissão de dados do veículo em tempo real para análise de desempenho.",
+      "en": "Telemetry system for the EFICEM team: real-time vehicle data acquisition and transmission for performance analysis."
+    },
+    "tags": ["kicad", "sistemas-embarcados"],
+    "source": "github",
+    "repo": "Cassio-Duvoisin/eficem_telemetria_26-1",
+    "repoUrl": "https://github.com/Cassio-Duvoisin/eficem_telemetria_26-1",
+    "tech": ["Embedded", "Telemetria"],
+    "featured": true
+  },
+  {
+    "id": "mastermind",
+    "title": {
+      "pt": "MasterMind",
+      "en": "MasterMind"
+    },
+    "description": {
+      "pt": "Implementação do jogo MasterMind em C++ aplicando programação orientada a objetos.",
+      "en": "MasterMind game implemented in C++ applying object-oriented programming."
+    },
+    "tags": ["programacao"],
+    "source": "github",
+    "repo": "Cassio-Duvoisin/MasterMind",
+    "repoUrl": "https://github.com/Cassio-Duvoisin/MasterMind",
+    "tech": ["C++"],
+    "featured": true
+  },
+  {
+    "id": "aurora-ai",
+    "title": {
+      "pt": "Aurora AI",
+      "en": "Aurora AI"
+    },
+    "description": {
+      "pt": "IA desenvolvida no Hackathon da NASA para prever tempestades solares.",
+      "en": "AI built at NASA's Hackathon to predict solar storms."
+    },
+    "tags": ["ia-ml", "ciencia-dados"],
+    "source": "github",
+    "repo": "Cassio-Duvoisin/Aurora_AI",
+    "repoUrl": "https://github.com/Cassio-Duvoisin/Aurora_AI",
+    "tech": ["Python"],
+    "featured": false
+  }
+]

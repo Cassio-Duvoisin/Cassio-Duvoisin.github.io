@@ -1,0 +1,48 @@
+{
+  "areas": [
+    {
+      "id": "computacao",
+      "label": { "pt": "Computação", "en": "Computing" },
+      "color": "#ea580c",
+      "subareas": [
+        { "id": "programacao", "label": { "pt": "Programação", "en": "Programming" } },
+        { "id": "ia-ml", "label": { "pt": "IA & Machine Learning", "en": "AI & Machine Learning" } },
+        { "id": "ciencia-dados", "label": { "pt": "Ciência de Dados", "en": "Data Science" } }
+      ]
+    },
+    {
+      "id": "eletronica",
+      "label": { "pt": "Eletrônica", "en": "Electronics" },
+      "color": "#ca8a04",
+      "subareas": [
+        { "id": "kicad", "label": { "pt": "KiCad / PCB", "en": "KiCad / PCB" } },
+        {
+          "id": "sistemas-embarcados",
+          "label": { "pt": "Sistemas Embarcados", "en": "Embedded Systems" }
+        },
+        { "id": "instrumentacao", "label": { "pt": "Instrumentação", "en": "Instrumentation" } }
+      ]
+    },
+    {
+      "id": "mecanica",
+      "label": { "pt": "Mecânica", "en": "Mechanical" },
+      "color": "#78716c",
+      "subareas": [
+        { "id": "cad", "label": { "pt": "CAD / Projeto Mecânico", "en": "CAD / Mechanical Design" } },
+        { "id": "moldes", "label": { "pt": "Moldes & Injeção", "en": "Molds & Injection" } }
+      ]
+    },
+    {
+      "id": "robotica-automacao",
+      "label": { "pt": "Robótica & Automação", "en": "Robotics & Automation" },
+      "color": "#b45309",
+      "subareas": [
+        { "id": "robotica", "label": { "pt": "Robótica", "en": "Robotics" } },
+        {
+          "id": "controle-automacao",
+          "label": { "pt": "Controle & Automação", "en": "Control & Automation" }
+        }
+      ]
+    }
+  ]
+}

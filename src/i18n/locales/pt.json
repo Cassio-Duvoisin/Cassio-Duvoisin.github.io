@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "home": "Início",
+    "cv": "Currículo",
+    "projects": "Projetos",
+    "publications": "Publicações",
+    "certificates": "Certificados"
+  },
+  "cv": {
+    "title": "Currículo",
+    "subtitle": "Meu currículo completo. Você também pode baixar o PDF.",
+    "download": "Baixar PDF",
+    "openTab": "Abrir em nova aba",
+    "unavailable": "Currículo indisponível no momento.",
+    "unavailableHint": "O PDF será exibido aqui assim que estiver disponível."
+  },
+  "home": {
+    "graphTitle": "Mapa de Conhecimento",
+    "graphSubtitle": "Áreas e subáreas conectadas aos meus projetos e publicações.",
+    "featuredProjects": "Projetos em Destaque",
+    "seeAllProjects": "Ver todos os projetos",
+    "education": "Formação",
+    "languages": "Idiomas",
+    "contact": "Contato"
+  },
+  "graph": {
+    "view": "Ver",
+    "kind": {
+      "project": "Projeto",
+      "publication": "Publicação",
+      "certificate": "Certificado"
+    }
+  },
+  "projects": {
+    "title": "Projetos",
+    "subtitle": "Uma seleção dos principais projetos que desenvolvi.",
+    "featured": "Destaques",
+    "all": "Outros repositórios",
+    "empty": "Nenhum projeto cadastrado ainda.",
+    "code": "Código",
+    "demo": "Demo"
+  },
+  "publications": {
+    "title": "Publicações",
+    "subtitle": "Artigos, resumos e trabalhos publicados.",
+    "empty": "Nenhuma publicação cadastrada ainda.",
+    "readMore": "Acessar publicação"
+  },
+  "certificates": {
+    "title": "Certificados",
+    "subtitle": "Cursos e certificações concluídas.",
+    "empty": "Nenhum certificado cadastrado ainda.",
+    "view": "Ver certificado",
+    "close": "Fechar",
+    "download": "Baixar PDF"
+  },
+  "common": {
+    "language": "Idioma",
+    "theme": "Tema",
+    "toggleTheme": "Alternar tema claro/escuro",
+    "present": "atual",
+    "notFoundTitle": "Página não encontrada",
+    "notFoundText": "A página que você procura não existe.",
+    "backHome": "Voltar ao início"
+  },
+  "footer": {
+    "builtWith": "Feito com React, Vite e Tailwind CSS.",
+    "rights": "Todos os direitos reservados."
+  }
+}
