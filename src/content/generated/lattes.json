@@ -12,10 +12,11 @@
       "course": "Engenharia Mecatrônica",
       "institution": "Universidade Federal de Santa Catarina",
       "status": {
-        "pt": "Em andamento",
-        "en": "In progress"
+        "pt": "Concluído",
+        "en": "Completed"
       },
-      "startYear": "2020"
+      "startYear": "2020",
+      "endYear": "2026"
     },
     {
       "degree": {
