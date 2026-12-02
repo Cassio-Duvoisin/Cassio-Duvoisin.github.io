@@ -18,7 +18,11 @@ export default function Nav({ theme, onToggleTheme }: { theme: Theme; onToggleTh
   return (
     <header className="sticky top-0 z-30 border-b border-neutral-200/70 bg-white/80 backdrop-blur dark:border-neutral-800 dark:bg-neutral-900/80">
       <nav className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
-        <NavLink to="/" className="text-lg font-extrabold tracking-tight" aria-label="Cassio Duvoisin">
+        <NavLink
+          to="/"
+          className="text-lg font-extrabold tracking-tight"
+          aria-label="Cassio Duvoisin"
+        >
           Cassio<span className="text-brand">.</span>Duvoisin
         </NavLink>
 

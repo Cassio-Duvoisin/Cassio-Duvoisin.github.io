@@ -12,7 +12,10 @@
     "download": "Download PDF",
     "openTab": "Open in new tab",
     "unavailable": "Résumé unavailable at the moment.",
-    "unavailableHint": "The PDF will show here as soon as it is available."
+    "unavailableHint": "The PDF will show here as soon as it is available.",
+    "version": "PDF version",
+    "version_pt": "Portuguese",
+    "version_en": "English"
   },
   "home": {
     "graphTitle": "Knowledge Map",
@@ -28,7 +31,8 @@
     "kind": {
       "project": "Project",
       "publication": "Publication",
-      "certificate": "Certificate"
+      "certificate": "Certificate",
+      "work": "Academic work"
     }
   },
   "projects": {
@@ -44,7 +48,19 @@
     "title": "Publications",
     "subtitle": "Articles, abstracts and published work.",
     "empty": "No publications registered yet.",
-    "readMore": "Open publication"
+    "readMore": "Open publication",
+    "readPdf": "Read the PDF in Academic Work",
+    "type": {
+      "article": "Articles",
+      "preprint": "Preprints",
+      "chapter": "Book chapters",
+      "book": "Books",
+      "monograph": "Monographs",
+      "patent": "Patents"
+    },
+    "field": {
+      "number": "Filing no."
+    }
   },
   "certificates": {
     "title": "Certificates",
@@ -66,5 +82,28 @@
   "footer": {
     "builtWith": "Built with React, Vite and Tailwind CSS.",
     "rights": "All rights reserved."
+  },
+  "works": {
+    "title": "Academic Work",
+    "subtitle": "Theses, papers and reports — read the PDF right here.",
+    "read": "Read the PDF",
+    "open": "Open",
+    "advisor": "Advisor",
+    "type": {
+      "tcc": "Thesis",
+      "article": "Paper",
+      "report": "Report",
+      "monograph": "Monograph",
+      "poster": "Poster",
+      "presentation": "Talk",
+      "other": "Work"
+    }
+  },
+  "media": {
+    "view": "View images",
+    "gallery": "Gallery",
+    "close": "Close gallery",
+    "previous": "Previous image",
+    "next": "Next image"
   }
 }

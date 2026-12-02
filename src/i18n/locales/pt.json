@@ -12,7 +12,10 @@
     "download": "Baixar PDF",
     "openTab": "Abrir em nova aba",
     "unavailable": "Currículo indisponível no momento.",
-    "unavailableHint": "O PDF será exibido aqui assim que estiver disponível."
+    "unavailableHint": "O PDF será exibido aqui assim que estiver disponível.",
+    "version": "Versão do PDF",
+    "version_pt": "Português",
+    "version_en": "Inglês"
   },
   "home": {
     "graphTitle": "Mapa de Conhecimento",
@@ -28,7 +31,8 @@
     "kind": {
       "project": "Projeto",
       "publication": "Publicação",
-      "certificate": "Certificado"
+      "certificate": "Certificado",
+      "work": "Trabalho"
     }
   },
   "projects": {
@@ -44,7 +48,19 @@
     "title": "Publicações",
     "subtitle": "Artigos, resumos e trabalhos publicados.",
     "empty": "Nenhuma publicação cadastrada ainda.",
-    "readMore": "Acessar publicação"
+    "readMore": "Acessar publicação",
+    "readPdf": "Ler o PDF em Trabalhos",
+    "type": {
+      "article": "Artigos",
+      "preprint": "Preprints",
+      "chapter": "Capítulos de livro",
+      "book": "Livros",
+      "monograph": "Monografias",
+      "patent": "Patentes"
+    },
+    "field": {
+      "number": "Nº do depósito"
+    }
   },
   "certificates": {
     "title": "Certificados",
@@ -66,5 +82,28 @@
   "footer": {
     "builtWith": "Feito com React, Vite e Tailwind CSS.",
     "rights": "Todos os direitos reservados."
+  },
+  "works": {
+    "title": "Trabalhos",
+    "subtitle": "Trabalhos acadêmicos, artigos e relatórios — leia o PDF aqui mesmo.",
+    "read": "Ler o PDF",
+    "open": "Abrir",
+    "advisor": "Orientação",
+    "type": {
+      "tcc": "TCC",
+      "article": "Artigo",
+      "report": "Relatório",
+      "monograph": "Monografia",
+      "poster": "Pôster",
+      "presentation": "Apresentação",
+      "other": "Trabalho"
+    }
+  },
+  "media": {
+    "view": "Ver imagens",
+    "gallery": "Galeria",
+    "close": "Fechar galeria",
+    "previous": "Imagem anterior",
+    "next": "Próxima imagem"
   }
 }

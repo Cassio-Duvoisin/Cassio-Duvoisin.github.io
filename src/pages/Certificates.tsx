@@ -41,7 +41,11 @@ export default function Certificates() {
 
       {active && (
         <Suspense fallback={null}>
-          <PdfViewer fileUrl={fileUrl} title={localized(active.title)} onClose={() => setActive(null)} />
+          <PdfViewer
+            fileUrl={fileUrl}
+            title={localized(active.title)}
+            onClose={() => setActive(null)}
+          />
         </Suspense>
       )}
     </div>

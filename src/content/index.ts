@@ -2,15 +2,18 @@ import { z } from 'zod';
 import {
   taxonomySchema,
   projectSchema,
+  workSchema,
   publicationSchema,
   certificateSchema,
   profileSchema,
   findDanglingTags,
+  findDanglingWorkRefs,
 } from './schema';
-import type { Taxonomy, Project, Publication, Certificate, Profile } from './types';
+import type { Taxonomy, Project, Work, Publication, Certificate, Profile } from './types';
 
 import taxonomyRaw from '../../content/taxonomy.json';
 import projectsRaw from '../../content/projects.json';
+import worksRaw from '../../content/works.json';
 import publicationsRaw from '../../content/publications.json';
 import certificatesRaw from '../../content/certificates.json';
 import profileRaw from '../../content/profile.json';
@@ -36,6 +39,7 @@ export const projects: Project[] = parseOrThrow(
   projectsRaw,
   'projects.json',
 );
+export const works: Work[] = parseOrThrow(z.array(workSchema), worksRaw, 'works.json');
 export const publications: Publication[] = parseOrThrow(
   z.array(publicationSchema),
   publicationsRaw,
@@ -51,10 +55,23 @@ export const profile: Profile = parseOrThrow(profileSchema, profileRaw, 'profile
 // Referential integrity: every content tag must resolve to a taxonomy subarea.
 const dangling = findDanglingTags(taxonomy, [
   ...projects.map((p) => ({ id: p.id, tags: p.tags })),
+  ...works.map((w) => ({ id: w.id, tags: w.tags })),
   ...publications.map((p) => ({ id: p.id, tags: p.tags })),
   ...certificates.map((c) => ({ id: c.id, tags: c.tags })),
 ]);
 if (dangling.length > 0) {
   const details = dangling.map((d) => `  - "${d.itemId}" -> unknown tag "${d.tag}"`).join('\n');
   throw new Error(`Content references tags missing from taxonomy.json:\n${details}`);
+}
+
+// Referential integrity: a publication's `workId` must resolve to a work.
+const danglingWorks = findDanglingWorkRefs(
+  works.map((w) => w.id),
+  publications,
+);
+if (danglingWorks.length > 0) {
+  const details = danglingWorks
+    .map((d) => `  - publication "${d.publicationId}" -> unknown work "${d.workId}"`)
+    .join('\n');
+  throw new Error(`Publications reference works missing from works.json:\n${details}`);
 }

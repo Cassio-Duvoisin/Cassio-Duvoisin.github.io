@@ -14,6 +14,8 @@
     "test:watch": "vitest",
     "parse:lattes": "tsx scripts/parse-lattes.ts",
     "fetch:github": "tsx scripts/fetch-github.ts",
+    "build:cv": "python scripts/build-cv.py",
+    "build:assets": "python scripts/build-assets.py",
     "test:e2e": "playwright test"
   },
   "dependencies": {

@@ -39,6 +39,19 @@ export const taxonomySchema = z.object({
   areas: z.array(areaSchema).min(1),
 });
 
+// --- Media (optional images attached to a project) --------------------------
+
+export const mediaItemSchema = z.object({
+  /** Path relative to the site base (e.g. "media/pcb-front.webp"). */
+  src: z.string().min(1),
+  /**
+   * Alt text is required in BOTH languages: the accessibility gate (axe, in the e2e
+   * suite) fails on images without a text alternative, so the contract enforces it.
+   */
+  alt: localizedString,
+  caption: localizedString.optional(),
+});
+
 // --- Projects --------------------------------------------------------------
 
 export const projectSchema = z.object({
@@ -58,19 +71,98 @@ export const projectSchema = z.object({
   year: z.number().int().optional(),
   /** Curated flag: featured on the Projetos page. */
   featured: z.boolean().default(false),
+  /** Explicit card cover, relative to the site base. Falls back to `media[0]`. */
   image: z.string().optional(),
+  /** Optional gallery — lets a project without a repository (e.g. a KiCad PCB) show itself. */
+  media: z.array(mediaItemSchema).default([]),
 });
 
+// --- Works (academic documents: TCC, papers, reports) ----------------------
+
+/** Document genre of an academic work, used for the card label. */
+export const workKind = z.enum([
+  'tcc',
+  'article',
+  'report',
+  'monograph',
+  'poster',
+  'presentation',
+  'other',
+]);
+
+/**
+ * An academic work is deliberately NOT a project: it carries an advisor and a course,
+ * and it has no repository, stack or stars. Modelling it separately keeps both contracts
+ * tight instead of making half of each one optional.
+ */
+export const workSchema = z
+  .object({
+    id: z.string().min(1),
+    title: localizedString,
+    summary: localizedString,
+    type: workKind,
+    /** Path to the PDF, relative to the site base (e.g. "works/tcc.pdf"). */
+    file: z.string().min(1).optional(),
+    /** External link when the document is hosted elsewhere (archive, DOI, repository). */
+    url: z.string().url().optional(),
+    year: z.number().int().optional(),
+    /** Course, lab or event the work belongs to. */
+    context: z.string().optional(),
+    advisor: z.string().optional(),
+    tags: z.array(tagId).default([]),
+    featured: z.boolean().default(false),
+  })
+  // A work the visitor can neither read nor open is a dead card.
+  .refine(
+    (work) => Boolean(work.file ?? work.url),
+    (work) => ({
+      message: `work "${work.id}" needs either a local "file" or an external "url"`,
+      path: ['file'],
+    }),
+  );
+
 // --- Publications ----------------------------------------------------------
+
+/**
+ * Publication genre. Patents are included: they are formal, citable output, but they get
+ * their own fields (number, office, status) and are grouped apart in the UI.
+ */
+export const publicationKind = z.enum([
+  'article',
+  'chapter',
+  'book',
+  'monograph',
+  'preprint',
+  'patent',
+]);
 
 export const publicationSchema = z.object({
   id: z.string().min(1),
   title: localizedString,
-  abstract: localizedString,
+  /** Optional: a patent or a book entry is often presented by metadata alone. */
+  abstract: localizedString.optional(),
+  type: publicationKind.default('article'),
   link: z.string().url().optional(),
   venue: z.string().optional(),
   authors: z.string().optional(),
   year: z.number().int().optional(),
+  /** Article / preprint. */
+  doi: z.string().optional(),
+  /** Book / chapter. */
+  isbn: z.string().optional(),
+  publisher: z.string().optional(),
+  /** Institution for a monograph, event for a poster. */
+  context: z.string().optional(),
+  /** Patent-only fields. */
+  patentNumber: z.string().optional(),
+  patentOffice: z.string().optional(),
+  patentStatus: localizedString.optional(),
+  /**
+   * Id of an entry in works.json whose PDF can be read on the Projects page. The PDF is
+   * hosted once, in works.json; a publication only points at it. Absent for anything that
+   * has no readable document (a patent, typically).
+   */
+  workId: z.string().optional(),
   tags: z.array(tagId).default([]),
 });
 
@@ -87,6 +179,11 @@ export const certificateSchema = z.object({
     .optional(),
   /** Path to the PDF, relative to the site base (e.g. "certificates/foo.pdf"). */
   file: z.string().min(1),
+  /**
+   * Build-time preview of the first page (see scripts/build-assets.py), relative to the
+   * site base. Optional: the card falls back to a generic document icon without it.
+   */
+  thumb: z.string().optional(),
   url: z.string().url().optional(),
   tags: z.array(tagId).default([]),
 });
@@ -178,6 +275,24 @@ export function findDanglingTags(
   for (const item of taggedItems) {
     for (const tag of item.tags) {
       if (!valid.has(tag)) dangling.push({ itemId: item.id, tag });
+    }
+  }
+  return dangling;
+}
+
+/**
+ * Referential integrity for the publication → work cross-link. A `workId` pointing at a
+ * work that does not exist would render a "read the PDF" action leading nowhere.
+ */
+export function findDanglingWorkRefs(
+  workIds: Iterable<string>,
+  publications: { id: string; workId?: string }[],
+): { publicationId: string; workId: string }[] {
+  const valid = new Set(workIds);
+  const dangling: { publicationId: string; workId: string }[] = [];
+  for (const pub of publications) {
+    if (pub.workId && !valid.has(pub.workId)) {
+      dangling.push({ publicationId: pub.id, workId: pub.workId });
     }
   }
   return dangling;

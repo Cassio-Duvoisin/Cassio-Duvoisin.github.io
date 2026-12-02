@@ -64,8 +64,7 @@ describe('parseLattes', () => {
 // (the raw XML is gitignored and absent there).
 describe('parseLattes (real export, local only)', () => {
   const dir = 'data/lattes';
-  const realXml =
-    existsSync(dir) && readdirSync(dir).find((f) => f.toLowerCase().endsWith('.xml'));
+  const realXml = existsSync(dir) && readdirSync(dir).find((f) => f.toLowerCase().endsWith('.xml'));
 
   it.skipIf(!realXml)('decodes Latin-1 without mojibake', () => {
     const xml = readFileSync(join(dir, realXml as string), 'latin1');

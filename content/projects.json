@@ -13,8 +13,63 @@
     "source": "github",
     "repo": "Cassio-Duvoisin/eficem_telemetria_26-1",
     "repoUrl": "https://github.com/Cassio-Duvoisin/eficem_telemetria_26-1",
-    "tech": ["Embedded", "Telemetria"],
-    "featured": true
+    "tech": ["KiCad", "ESP32-S3", "LoRa", "Embedded"],
+    "featured": true,
+    "image": "media/telemetria-pcb-card.webp",
+    "media": [
+      {
+        "src": "media/telemetria-pcb-full.webp",
+        "alt": {
+          "pt": "Layout da placa de telemetria no KiCad, com o módulo ESP32-S3, o rádio LoRa e os conectores dos sensores",
+          "en": "KiCad layout of the telemetry board, showing the ESP32-S3 module, the LoRa radio and the sensor connectors"
+        },
+        "caption": {
+          "pt": "Roteamento da PCB — EFICEM 2026",
+          "en": "PCB routing — EFICEM 2026"
+        }
+      },
+      {
+        "src": "media/telemetria-schema-full.webp",
+        "alt": {
+          "pt": "Esquemático KiCad da placa de telemetria: microcontrolador, conversores de tensão, rádio LoRa, unidade de medição inercial e buffer com amplificador operacional",
+          "en": "KiCad schematic of the telemetry board: microcontroller, voltage converters, LoRa radio, inertial measurement unit and op-amp buffer"
+        },
+        "caption": {
+          "pt": "Esquemático completo, com os blocos de aquisição e alimentação",
+          "en": "Full schematic, with the acquisition and power blocks"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mecababa-pcb",
+    "title": {
+      "pt": "Placa Controladora MECABABA",
+      "en": "MECABABA Controller Board"
+    },
+    "description": {
+      "pt": "Placa controladora de robô projetada em KiCad como trabalho de disciplina, em equipe de quatro. Reúne o módulo ESP32-WROOM-32, dois drivers ULN2003A para acionamento dos motores de passo, conversor step-down LM2596 para alimentar a lógica a partir da bateria ou de 12 V, chave DIP de configuração e diodos Schottky de proteção nas entradas.",
+      "en": "Robot controller board designed in KiCad as a course project, by a team of four. It brings together an ESP32-WROOM-32 module, two ULN2003A drivers for the stepper motors, an LM2596 step-down converter feeding the logic from the battery or a 12 V supply, a DIP configuration switch and Schottky protection diodes on the inputs."
+    },
+    "tags": ["kicad", "robotica", "sistemas-embarcados"],
+    "source": "manual",
+    "tech": ["KiCad", "ESP32", "ULN2003A"],
+    "year": 2025,
+    "featured": true,
+    "image": "media/2r-pcb-card.webp",
+    "media": [
+      {
+        "src": "media/2r-pcb-full.webp",
+        "alt": {
+          "pt": "Layout da placa controladora MECABABA no KiCad, com o módulo ESP32-WROOM-32 ao centro, os drivers de motor de passo e os conectores de bateria e de 12 V",
+          "en": "KiCad layout of the MECABABA controller board, with the ESP32-WROOM-32 module at the centre, the stepper motor drivers and the battery and 12 V connectors"
+        },
+        "caption": {
+          "pt": "Roteamento da PCB, com a serigrafia do mascote da equipe",
+          "en": "PCB routing, with the team mascot on the silkscreen"
+        }
+      }
+    ]
   },
   {
     "id": "mastermind",

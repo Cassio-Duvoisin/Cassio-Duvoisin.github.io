@@ -18,9 +18,19 @@ alguns com CPF), nunca publicada.
    ```
 
    Isso gera os arquivos processados em `public/certificates/`.
-4. Cadastre/edite as entradas em `content/certificates.json` (título bilíngue, `issuer`,
-   `date`, `file`, `tags`). Veja [content-authoring.md](content-authoring.md).
-5. Rode `npm test` — um teste garante que todo `file` existe e tem menos de 10 MB.
+
+4. Gere as miniaturas dos cartões:
+
+   ```
+   npm run build:assets
+   ```
+
+   Isso grava um WebP por certificado em `public/certificates/thumbs/`. Detalhes em
+   [media.md](media.md).
+
+5. Cadastre/edite as entradas em `content/certificates.json` (título bilíngue, `issuer`,
+   `date`, `file`, `thumb`, `tags`). Veja [content-authoring.md](content-authoring.md).
+6. Rode `npm test` — um teste garante que todo `file` existe e tem menos de 10 MB.
 
 ## Ações do pipeline
 

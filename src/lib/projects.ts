@@ -28,7 +28,7 @@ export function enrichProjects(projects: Project[], repos: GithubRepo[]): Enrich
       homepage: repo.homepage ?? null,
       // Fall back to the repo's live URL/demo when the project omits them.
       repoUrl: p.repoUrl ?? repo.url,
-      url: p.url ?? (repo.homepage ?? undefined),
+      url: p.url ?? repo.homepage ?? undefined,
     };
   });
 }

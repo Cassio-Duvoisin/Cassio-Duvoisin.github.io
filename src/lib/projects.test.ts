@@ -11,6 +11,7 @@ const project: Project = {
   repo: 'Cassio-Duvoisin/MasterMind',
   tech: ['C++'],
   featured: true,
+  media: [],
 };
 
 const repo: GithubRepo = {

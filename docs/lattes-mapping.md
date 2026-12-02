@@ -20,12 +20,12 @@ Lattes (`data/lattes/7075674377712571.xml`) e define, campo a campo, o que o par
 `PERMISSAO-DE-DIVULGACAO="NAO"` está presente. O parser deve emitir uma allowlist e
 **descartar** os campos sensíveis abaixo, que existem no XML mas não podem ir ao site:
 
-| Campo no XML | Motivo |
-| ------------ | ------ |
-| `CPF`, `NUMERO-IDENTIDADE`, `ORGAO-EMISSOR`, `DATA-DE-EMISSAO` | Documentos pessoais |
-| `DATA-NASCIMENTO`, `SEXO`, `RACA-OU-COR`, `NACIONALIDADE`, `NUMERO-DO-PASSAPORTE` | Dados pessoais |
-| `NOME-DO-PAI`, `NOME-DA-MAE` | Terceiros |
-| `<ENDERECO-RESIDENCIAL>` (LOGRADOURO, CEP, CIDADE, BAIRRO, DDD, TELEFONE) | Endereço/telefone |
+| Campo no XML                                                                      | Motivo              |
+| --------------------------------------------------------------------------------- | ------------------- |
+| `CPF`, `NUMERO-IDENTIDADE`, `ORGAO-EMISSOR`, `DATA-DE-EMISSAO`                    | Documentos pessoais |
+| `DATA-NASCIMENTO`, `SEXO`, `RACA-OU-COR`, `NACIONALIDADE`, `NUMERO-DO-PASSAPORTE` | Dados pessoais      |
+| `NOME-DO-PAI`, `NOME-DA-MAE`                                                      | Terceiros           |
+| `<ENDERECO-RESIDENCIAL>` (LOGRADOURO, CEP, CIDADE, BAIRRO, DDD, TELEFONE)         | Endereço/telefone   |
 
 O parser opera por **allowlist** (só copia o que está mapeado abaixo), garantindo que
 qualquer campo sensível novo do Lattes fique fora por padrão.
@@ -34,13 +34,13 @@ qualquer campo sensível novo do Lattes fique fora por padrão.
 
 ### 1. Perfil / identificação — `DADOS-GERAIS`
 
-| Campo do site | Fonte XML (XPath) | Cardinalidade | Valor no arquivo |
-| ------------- | ----------------- | ------------- | ---------------- |
-| `fullName` | `/CURRICULO-VITAE/DADOS-GERAIS/@NOME-COMPLETO` | 1 | "Cassio Vitor Duvoisin" |
-| `citationName` | `.../@NOME-EM-CITACOES-BIBLIOGRAFICAS` | 1 | "DUVOISIN, C. V." |
-| `email` | `.../ENDERECO/ENDERECO-PROFISSIONAL/@E-MAIL` | 0..1 | "cassioduvoisin@gmail.com" |
-| `orcid` | `.../@ORCID-ID` | 0..1 | "" (vazio → omitir) |
-| `lastUpdated` | `/CURRICULO-VITAE/@DATA-ATUALIZACAO` (DDMMYYYY → ISO) | 1 | 16/05/2024 |
+| Campo do site  | Fonte XML (XPath)                                     | Cardinalidade | Valor no arquivo           |
+| -------------- | ----------------------------------------------------- | ------------- | -------------------------- |
+| `fullName`     | `/CURRICULO-VITAE/DADOS-GERAIS/@NOME-COMPLETO`        | 1             | "Cassio Vitor Duvoisin"    |
+| `citationName` | `.../@NOME-EM-CITACOES-BIBLIOGRAFICAS`                | 1             | "DUVOISIN, C. V."          |
+| `email`        | `.../ENDERECO/ENDERECO-PROFISSIONAL/@E-MAIL`          | 0..1          | "cassioduvoisin@gmail.com" |
+| `orcid`        | `.../@ORCID-ID`                                       | 0..1          | "" (vazio → omitir)        |
+| `lastUpdated`  | `/CURRICULO-VITAE/@DATA-ATUALIZACAO` (DDMMYYYY → ISO) | 1             | 16/05/2024                 |
 
 E-mail de contato profissional é intencionalmente incluído (é contato público desejado).
 
@@ -50,29 +50,29 @@ Cada filho é um nível. Elementos observados: `GRADUACAO`, `ENSINO-MEDIO-SEGUND
 Outros níveis possíveis no padrão Lattes (mapear se aparecerem): `MESTRADO`, `DOUTORADO`,
 `ESPECIALIZACAO`, `POS-DOUTORADO`.
 
-| Campo do site | Fonte XML | Cardinalidade | Exemplo no arquivo |
-| ------------- | --------- | ------------- | ------------------ |
-| `degree` (rótulo do nível) | nome do elemento (`GRADUACAO` → "Graduação") | 1 por item | Graduação; Ensino Médio |
-| `course` | `@NOME-CURSO` | 0..1 | "Engenharia Mecatrônica" |
-| `institution` | `@NOME-INSTITUICAO` | 1 | "Universidade Federal de Santa Catarina" |
-| `status` | `@STATUS-DO-CURSO` | 1 | `EM_ANDAMENTO` / `CONCLUIDO` |
-| `startYear` | `@ANO-DE-INICIO` | 0..1 | "2020"; "2017" |
-| `endYear` | `@ANO-DE-CONCLUSAO` | 0..1 | "" (em andamento); "2019" |
-| `order` | `@SEQUENCIA-FORMACAO` (ordenar desc) | 1 | "2"; "1" |
+| Campo do site              | Fonte XML                                    | Cardinalidade | Exemplo no arquivo                       |
+| -------------------------- | -------------------------------------------- | ------------- | ---------------------------------------- |
+| `degree` (rótulo do nível) | nome do elemento (`GRADUACAO` → "Graduação") | 1 por item    | Graduação; Ensino Médio                  |
+| `course`                   | `@NOME-CURSO`                                | 0..1          | "Engenharia Mecatrônica"                 |
+| `institution`              | `@NOME-INSTITUICAO`                          | 1             | "Universidade Federal de Santa Catarina" |
+| `status`                   | `@STATUS-DO-CURSO`                           | 1             | `EM_ANDAMENTO` / `CONCLUIDO`             |
+| `startYear`                | `@ANO-DE-INICIO`                             | 0..1          | "2020"; "2017"                           |
+| `endYear`                  | `@ANO-DE-CONCLUSAO`                          | 0..1          | "" (em andamento); "2019"                |
+| `order`                    | `@SEQUENCIA-FORMACAO` (ordenar desc)         | 1             | "2"; "1"                                 |
 
 Normalizações: `STATUS-DO-CURSO` `EM_ANDAMENTO`→"Em andamento", `CONCLUIDO`→"Concluído".
 Nomes de elemento → rótulo PT/EN via tabela no parser.
 
 ### 3. Idiomas — `IDIOMAS/IDIOMA`
 
-| Campo do site | Fonte XML | Cardinalidade | Exemplos |
-| ------------- | --------- | ------------- | -------- |
-| `code` | `@IDIOMA` | 1 por idioma | PT, EN, DE |
-| `name` | `@DESCRICAO-DO-IDIOMA` | 1 | "Português", "Inglês", "Alemão" |
-| `reading` | `@PROFICIENCIA-DE-LEITURA` | 1 | BEM, RAZOAVELMENTE |
-| `speaking` | `@PROFICIENCIA-DE-FALA` | 1 | BEM, RAZOAVELMENTE, POUCO |
-| `writing` | `@PROFICIENCIA-DE-ESCRITA` | 1 | BEM, RAZOAVELMENTE |
-| `comprehension` | `@PROFICIENCIA-DE-COMPREENSAO` | 1 | BEM, POUCO |
+| Campo do site   | Fonte XML                      | Cardinalidade | Exemplos                        |
+| --------------- | ------------------------------ | ------------- | ------------------------------- |
+| `code`          | `@IDIOMA`                      | 1 por idioma  | PT, EN, DE                      |
+| `name`          | `@DESCRICAO-DO-IDIOMA`         | 1             | "Português", "Inglês", "Alemão" |
+| `reading`       | `@PROFICIENCIA-DE-LEITURA`     | 1             | BEM, RAZOAVELMENTE              |
+| `speaking`      | `@PROFICIENCIA-DE-FALA`        | 1             | BEM, RAZOAVELMENTE, POUCO       |
+| `writing`       | `@PROFICIENCIA-DE-ESCRITA`     | 1             | BEM, RAZOAVELMENTE              |
+| `comprehension` | `@PROFICIENCIA-DE-COMPREENSAO` | 1             | BEM, POUCO                      |
 
 Proficiência normalizada: `BEM`→"Avançado/Fluente", `RAZOAVELMENTE`→"Intermediário",
 `POUCO`→"Básico" (mapa PT/EN no parser).

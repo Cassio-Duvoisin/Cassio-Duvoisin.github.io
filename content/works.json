@@ -1,0 +1,36 @@
+[
+  {
+    "id": "tcc-indoor-tracking-xr",
+    "title": {
+      "pt": "Visualização de Rastreamento Indoor Assistida por Realidade Aumentada",
+      "en": "Indoor Tracking Visualization Assisted by Augmented Reality"
+    },
+    "summary": {
+      "pt": "Arquitetura de visualização em realidade aumentada que sobrepõe o histórico de rastreamento diretamente no ambiente físico, reduzindo a carga cognitiva de traduzir coordenadas abstratas em espaço real. Usa calibração por marcadores fiduciais ArUco e transformação de similaridade 2D (Umeyama), com trajetórias reconstruídas via pipeline HTTP/JSON no Unity.",
+      "en": "An augmented reality visualization architecture that overlays historical tracking data directly onto the physical environment, cutting the cognitive load of mentally translating abstract coordinates into real space. Uses ArUco fiducial calibration and a closed-form 2D similarity transform (Umeyama), with trajectories reconstructed through an HTTP/JSON pipeline in Unity."
+    },
+    "type": "tcc",
+    "file": "works/tcc-indoor-tracking-xr.pdf",
+    "year": 2026,
+    "context": "Engenharia Mecatrônica — UFSC, Joinville",
+    "tags": ["realidade-estendida", "programacao", "instrumentacao"],
+    "featured": true
+  },
+  {
+    "id": "artigo-sige",
+    "title": {
+      "pt": "Sistema de Aprendizado de Máquina como Apoio ao Monitoramento da Saúde Estrutural de Aeronaves",
+      "en": "Machine Learning System to Support Aircraft Structural Health Monitoring"
+    },
+    "summary": {
+      "pt": "Modelo de aprendizado de máquina baseado em perceptrons multicamadas que classifica uma estrutura aeronáutica como íntegra ou danificada, a partir de dados da TU Delft. Com 90% de acurácia, localiza falhas com precisão e elimina falsos positivos, apoiando a manutenção baseada em condição.",
+      "en": "A multilayer-perceptron model that classifies an aircraft structure as healthy or damaged using data from TU Delft. At 90% accuracy it locates faults precisely and eliminates false positives, supporting condition-based maintenance."
+    },
+    "type": "article",
+    "file": "works/artigo-sige.pdf",
+    "year": 2024,
+    "context": "XXVI SIGE — Instituto Tecnológico de Aeronáutica (ITA)",
+    "tags": ["ia-ml", "ciencia-dados", "instrumentacao"],
+    "featured": true
+  }
+]

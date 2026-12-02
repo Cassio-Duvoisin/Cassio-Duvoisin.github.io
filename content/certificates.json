@@ -8,6 +8,7 @@
     "issuer": "UFSC — PROPESQ",
     "date": "2024",
     "file": "certificates/demibav-pibic.pdf",
+    "thumb": "certificates/thumbs/demibav-pibic.webp",
     "tags": ["moldes", "cad"]
   },
   {
@@ -19,18 +20,8 @@
     "issuer": "UFSC — PROPESQ",
     "date": "2024",
     "file": "certificates/instrumentacao-moldes-pibic.pdf",
+    "thumb": "certificates/thumbs/instrumentacao-moldes-pibic.webp",
     "tags": ["instrumentacao", "sistemas-embarcados"]
-  },
-  {
-    "id": "artigo-sige",
-    "title": {
-      "pt": "Artigo — Aprendizado de Máquina no Monitoramento da Saúde Estrutural de Aeronaves",
-      "en": "Paper — Machine Learning for Aircraft Structural Health Monitoring"
-    },
-    "issuer": "XXVI SIGE — ITA/DCTA",
-    "date": "2024",
-    "file": "certificates/artigo-sige.pdf",
-    "tags": ["ia-ml", "ciencia-dados"]
   },
   {
     "id": "sige-apresentacao",
@@ -41,6 +32,7 @@
     "issuer": "ITA — DCTA",
     "date": "2024",
     "file": "certificates/sige-apresentacao.pdf",
+    "thumb": "certificates/thumbs/sige-apresentacao.webp",
     "tags": ["ia-ml"]
   },
   {
@@ -51,6 +43,7 @@
     },
     "issuer": "NASA Space Apps Challenge",
     "file": "certificates/hackathon-nasa-spaceapps.pdf",
+    "thumb": "certificates/thumbs/hackathon-nasa-spaceapps.webp",
     "tags": ["ia-ml"]
   },
   {
@@ -62,6 +55,7 @@
     "issuer": "UFSC",
     "date": "2022-09",
     "file": "certificates/machine-learning-python.pdf",
+    "thumb": "certificates/thumbs/machine-learning-python.webp",
     "tags": ["ia-ml", "programacao"]
   },
   {
@@ -73,6 +67,7 @@
     "issuer": "UFSC",
     "date": "2024-07",
     "file": "certificates/curso-sistemas-operacionais.pdf",
+    "thumb": "certificates/thumbs/curso-sistemas-operacionais.webp",
     "tags": ["programacao"]
   },
   {
@@ -84,6 +79,7 @@
     "issuer": "UFSC — CTJ Joinville",
     "date": "2022-11",
     "file": "certificates/botcem.pdf",
+    "thumb": "certificates/thumbs/botcem.webp",
     "tags": ["robotica"]
   },
   {
@@ -94,6 +90,7 @@
     },
     "issuer": "UFSC — Joinville",
     "file": "certificates/etech-jr.pdf",
+    "thumb": "certificates/thumbs/etech-jr.webp",
     "tags": []
   },
   {
@@ -105,6 +102,7 @@
     "issuer": "UFSC — PROGRAD",
     "date": "2022",
     "file": "certificates/monitoria-2022-1.pdf",
+    "thumb": "certificates/thumbs/monitoria-2022-1.webp",
     "tags": []
   },
   {
@@ -116,6 +114,7 @@
     "issuer": "UFSC — PROGRAD",
     "date": "2022",
     "file": "certificates/monitoria-2022-2.pdf",
+    "thumb": "certificates/thumbs/monitoria-2022-2.webp",
     "tags": []
   },
   {
@@ -127,6 +126,7 @@
     "issuer": "UFSC — PROGRAD",
     "date": "2023",
     "file": "certificates/monitoria-2023-2.pdf",
+    "thumb": "certificates/thumbs/monitoria-2023-2.webp",
     "tags": []
   }
 ]

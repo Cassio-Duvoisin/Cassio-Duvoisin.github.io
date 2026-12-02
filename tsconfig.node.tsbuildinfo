@@ -1,0 +1,1 @@
+{"root":["./vite.config.ts","./scripts/fetch-github.ts","./scripts/parse-lattes.ts","./scripts/__tests__/docs.test.ts","./scripts/__tests__/fetch-github.test.ts","./scripts/__tests__/parse-lattes.test.ts","./vitest.config.ts"],"version":"5.9.3"}

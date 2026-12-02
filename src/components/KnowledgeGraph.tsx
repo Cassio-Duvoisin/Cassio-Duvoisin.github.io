@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { hierarchy, pack, type HierarchyCircularNode } from 'd3-hierarchy';
-import { taxonomy, projects, publications, certificates } from '../content';
+import { taxonomy, projects, works, publications, certificates } from '../content';
 import { buildPack, type PackNode } from '../graph/buildPack';
 import { useLocalized } from '../i18n/useLocale';
 
@@ -10,6 +10,7 @@ const SIZE = 760; // viewBox units; the SVG scales responsively to its container
 
 const KIND_ROUTE: Record<string, string> = {
   project: '/projetos',
+  work: '/projetos',
   publication: '/publicacoes',
   certificate: '/certificados',
 };
@@ -27,7 +28,13 @@ export default function KnowledgeGraph() {
 
   const layout = useMemo(() => {
     const root = buildPack(taxonomy, [
-      ...projects.map((p) => ({ id: p.id, title: p.title, tags: p.tags, kind: 'project' as const })),
+      ...projects.map((p) => ({
+        id: p.id,
+        title: p.title,
+        tags: p.tags,
+        kind: 'project' as const,
+      })),
+      ...works.map((w) => ({ id: w.id, title: w.title, tags: w.tags, kind: 'work' as const })),
       ...publications.map((p) => ({
         id: p.id,
         title: p.title,

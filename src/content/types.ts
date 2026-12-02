@@ -4,8 +4,12 @@ import type {
   areaSchema,
   subareaSchema,
   taxonomySchema,
+  mediaItemSchema,
   projectSchema,
+  workSchema,
+  workKind,
   publicationSchema,
+  publicationKind,
   certificateSchema,
   profileSchema,
   socialSchema,
@@ -21,8 +25,12 @@ export type LocalizedString = z.infer<typeof localizedString>;
 export type Area = z.infer<typeof areaSchema>;
 export type Subarea = z.infer<typeof subareaSchema>;
 export type Taxonomy = z.infer<typeof taxonomySchema>;
+export type MediaItem = z.infer<typeof mediaItemSchema>;
 export type Project = z.infer<typeof projectSchema>;
+export type Work = z.infer<typeof workSchema>;
+export type WorkKind = z.infer<typeof workKind>;
 export type Publication = z.infer<typeof publicationSchema>;
+export type PublicationKind = z.infer<typeof publicationKind>;
 export type Certificate = z.infer<typeof certificateSchema>;
 export type Profile = z.infer<typeof profileSchema>;
 export type Social = z.infer<typeof socialSchema>;

@@ -28,7 +28,8 @@ void i18n.use(initReactI18next).init({
 
 i18n.on('languageChanged', (lng) => {
   if (typeof localStorage !== 'undefined') localStorage.setItem(STORAGE_KEY, lng);
-  if (typeof document !== 'undefined') document.documentElement.lang = lng === 'en' ? 'en' : 'pt-BR';
+  if (typeof document !== 'undefined')
+    document.documentElement.lang = lng === 'en' ? 'en' : 'pt-BR';
 });
 
 export default i18n;

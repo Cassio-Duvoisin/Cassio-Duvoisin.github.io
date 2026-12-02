@@ -79,7 +79,11 @@ function labelWithFallback(map: Record<string, LocalizedString>, key: string | u
 
 /** Parse a decoded Lattes XML string into the sanitized, schema-valid model. */
 export function parseLattes(xml: string): Lattes {
-  const parser = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: '', trimValues: true });
+  const parser = new XMLParser({
+    ignoreAttributes: false,
+    attributeNamePrefix: '',
+    trimValues: true,
+  });
   const doc = parser.parse(xml);
   const root = doc['CURRICULO-VITAE'] ?? {};
   const dados = root['DADOS-GERAIS'] ?? {};
@@ -143,7 +147,9 @@ function findXmlFile(): string {
   }
   const xml = readdirSync(LATTES_DIR).find((f) => f.toLowerCase().endsWith('.xml'));
   if (!xml) {
-    throw new Error(`No .xml file found in ${LATTES_DIR}. Export your CV from the Lattes platform.`);
+    throw new Error(
+      `No .xml file found in ${LATTES_DIR}. Export your CV from the Lattes platform.`,
+    );
   }
   return join(LATTES_DIR, xml);
 }
@@ -164,7 +170,8 @@ function main() {
 
 // Run only when executed directly (not when imported by tests).
 const isDirectRun =
-  process.argv[1] && fileURLToPath(pathToFileURL(process.argv[1]).href) === fileURLToPath(import.meta.url);
+  process.argv[1] &&
+  fileURLToPath(pathToFileURL(process.argv[1]).href) === fileURLToPath(import.meta.url);
 if (isDirectRun) {
   main();
 }

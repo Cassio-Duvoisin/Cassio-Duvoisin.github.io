@@ -16,7 +16,10 @@ export default function Home() {
   const { t } = useTranslation();
   const localized = useLocalized();
   const featured = useMemo(
-    () => enrichProjects(projects, []).filter((p) => p.featured).slice(0, 3),
+    () =>
+      enrichProjects(projects, [])
+        .filter((p) => p.featured)
+        .slice(0, 3),
     [],
   );
 
@@ -111,7 +114,10 @@ export default function Home() {
           <Section title={t('home.education')}>
             <ul className="space-y-4">
               {lattes.education.map((ed, i) => (
-                <li key={i} className="rounded-xl border border-neutral-200 p-4 dark:border-neutral-800">
+                <li
+                  key={i}
+                  className="rounded-xl border border-neutral-200 p-4 dark:border-neutral-800"
+                >
                   <p className="font-semibold">{ed.course ?? localized(ed.degree)}</p>
                   <p className="text-sm text-neutral-500">{ed.institution}</p>
                   <p className="mt-1 text-xs text-neutral-500">

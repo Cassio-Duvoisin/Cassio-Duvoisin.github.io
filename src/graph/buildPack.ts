@@ -1,6 +1,6 @@
 import type { LocalizedString, Taxonomy } from '../content/types';
 
-export type LeafKind = 'project' | 'publication' | 'certificate';
+export type LeafKind = 'project' | 'work' | 'publication' | 'certificate';
 
 /** A tagged content item that can appear as a leaf in the knowledge hierarchy. */
 export interface TaggedItem {
@@ -67,7 +67,13 @@ export function buildPack(taxonomy: Taxonomy, items: TaggedItem[]): PackNode {
       });
     }
     if (subareas.length === 0) continue; // prune empty area
-    areas.push({ id: `area:${area.id}`, label: area.label, type: 'area', color, children: subareas });
+    areas.push({
+      id: `area:${area.id}`,
+      label: area.label,
+      type: 'area',
+      color,
+      children: subareas,
+    });
   }
 
   return {

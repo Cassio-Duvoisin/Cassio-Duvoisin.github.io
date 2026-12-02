@@ -63,8 +63,8 @@ describe('mapRepos', () => {
 
 describe('fetchGithubRepos', () => {
   it('maps a successful API response into schema-valid data', async () => {
-    const fakeFetch = vi.fn(async () =>
-      new Response(JSON.stringify(rawRepos), { status: 200 }),
+    const fakeFetch = vi.fn(
+      async () => new Response(JSON.stringify(rawRepos), { status: 200 }),
     ) as unknown as typeof fetch;
 
     const data = await fetchGithubRepos('Cassio-Duvoisin', undefined, fakeFetch);
@@ -73,8 +73,8 @@ describe('fetchGithubRepos', () => {
   });
 
   it('throws on a non-ok response so the caller can fall back to the snapshot', async () => {
-    const fakeFetch = vi.fn(async () =>
-      new Response('rate limited', { status: 403, statusText: 'Forbidden' }),
+    const fakeFetch = vi.fn(
+      async () => new Response('rate limited', { status: 403, statusText: 'Forbidden' }),
     ) as unknown as typeof fetch;
 
     await expect(fetchGithubRepos('Cassio-Duvoisin', undefined, fakeFetch)).rejects.toThrow(/403/);

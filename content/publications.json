@@ -1,1 +1,89 @@
-[]
+[
+  {
+    "id": "sige-2024-shm",
+    "title": {
+      "pt": "Sistema de Aprendizado de Máquina como Apoio ao Monitoramento da Saúde Estrutural de Aeronaves",
+      "en": "Machine Learning System to Support Aircraft Structural Health Monitoring"
+    },
+    "type": "article",
+    "abstract": {
+      "pt": "A manutenção de aeronaves é essencial para a operação segura, mas o uso de cronogramas baseados em intervalos temporais fixos gera custos elevados, podendo chegar a 15% das despesas operacionais, e não impede falhas inesperadas. O monitoramento da saúde estrutural (SHM), parte da manutenção baseada em condição (CBM), oferece uma alternativa eficaz, reduzindo os custos de manutenção em até 30%. Este trabalho desenvolve um modelo de aprendizado de máquina baseado em perceptrons multicamadas para classificar uma estrutura como íntegra ou danificada, usando dados da Universidade TU Delft. Com 90% de acurácia, o modelo aumenta a confiabilidade do sistema ao localizar falhas com precisão e eliminar falsos positivos.",
+      "en": "Aircraft maintenance is essential for safe operation, but the use of schedules based on fixed time intervals generates high costs potentially reaching 15% of operating expenses and does not prevent unexpected failures. Structural Health Monitoring (SHM), part of Condition-Based Maintenance (CBM), offers an effective alternative, reducing maintenance costs by up to 30%. This work develops a machine learning model based on multilayer perceptrons to classify a structure as healthy or damaged, using data from TU Delft University. With 90% accuracy, the model increases system reliability by precisely locating faults and eliminating false positives."
+    },
+    "authors": "ALBINO, A. C. R.; DUVOISIN, C. V.; BERKENBROCK, G. R.",
+    "year": 2024,
+    "venue": "XXVI SIGE — Simpósio de Aplicações Operacionais em Áreas de Defesa, ITA",
+    "workId": "artigo-sige",
+    "tags": ["ia-ml", "ciencia-dados", "instrumentacao"]
+  },
+  {
+    "id": "tcc-2026-indoor-tracking",
+    "title": {
+      "pt": "Visualização de Rastreamento Indoor Assistida por Realidade Aumentada",
+      "en": "Indoor Tracking Visualization Assisted by Augmented Reality"
+    },
+    "type": "monograph",
+    "abstract": {
+      "pt": "Sistemas de localização indoor rastreiam continuamente a posição de objetos e pessoas em ambientes onde o sinal GNSS não está disponível. Interfaces convencionais apresentam essa informação em painéis bidimensionais, exigindo que o operador traduza mentalmente coordenadas abstratas em espaço físico, o que aumenta a carga cognitiva e a probabilidade de erro em cenários de alta demanda. Este trabalho propõe uma arquitetura de visualização em realidade aumentada que sobrepõe o histórico de rastreamento diretamente ao ambiente físico, reduzindo a necessidade de transformação espacial mental. O sistema mapeia as coordenadas abstratas para o espaço da RA por meio de uma calibração por sessão com marcadores fiduciais (ArUco) e uma transformação de similaridade 2D de forma fechada (mínimos quadrados de Umeyama). As trajetórias são reconstruídas dinamicamente por um pipeline de dados HTTP/JSON agnóstico de plataforma, usando o LineRenderer do Unity. A abordagem é avaliada por análise quantitativa da acurácia de reconstrução espacial e do desempenho de renderização em hardware de smartphone comum.",
+      "en": "Indoor localization systems continuously track the position of objects and people in environments where GNSS signals are unavailable. Conventional interfaces typically present this information through two-dimensional dashboards, requiring operators to mentally translate abstract coordinates into physical space, increasing cognitive load and error likelihood in high-demand scenarios. This work proposes an augmented reality (AR) visualization architecture that overlays historical tracking data directly onto the physical environment, reducing the need for mental spatial transformation. The system maps abstract tracking coordinates to the AR world space by requiring a per-session calibration using physical fiducial markers (ArUco) and a closed-form 2D similarity transformation (Umeyama least-squares). Trajectories are dynamically reconstructed via a platform-agnostic HTTP and JSON data pipeline, utilizing Unity LineRenderer. The approach is evaluated through quantitative analysis of spatial reconstruction accuracy and rendering performance on commodity smartphone hardware."
+    },
+    "authors": "DUVOISIN, C. V.",
+    "year": 2026,
+    "context": "Universidade Federal de Santa Catarina — Joinville",
+    "workId": "tcc-indoor-tracking-xr",
+    "tags": ["realidade-estendida", "programacao", "instrumentacao"]
+  },
+  {
+    "id": "pibic-visao-computacional-corpos-prova",
+    "title": {
+      "pt": "Visão Computacional para Medição de Corpos de Prova de Máquinas de Injeção de Polímeros",
+      "en": "Computer Vision for the Measurement of Test Specimens from Polymer Injection Machines"
+    },
+    "type": "monograph",
+    "abstract": {
+      "pt": "Este projeto explorou a aplicação de técnicas de visão computacional na medição de corpos de prova gerados por processos de injeção de polímeros. Foi desenvolvido um protótipo físico em MDF, equipado com isolamento de luz e sistema de fundo removível, adaptável a diferentes materiais. A técnica de iluminação Brightfield foi escolhida após testes preliminares, fornecendo imagens de alta qualidade para o processo de medição. O software de detecção de bordas, implementado com o algoritmo de Canny e a Transformada de Hough, obteve resultados satisfatórios na identificação dos contornos dos corpos de prova. Embora o sistema tenha demonstrado eficiência, melhorias ainda são necessárias, como a integração de novos algoritmos e ajustes para lidar com a variação de materiais, visando maior precisão e flexibilidade em aplicações industriais futuras.",
+      "en": "This project explored the application of computer vision techniques for measuring test specimens generated by polymer injection processes. A physical prototype was developed using MDF, equipped with light isolation and a removable background system, adaptable to different materials. The Brightfield illumination technique was chosen after preliminary tests, providing high-quality images for the measurement process. The edge detection software, implemented with the Canny algorithm and the Hough Transform, yielded satisfactory results in identifying the contours of the test specimens. Although the system demonstrated efficiency, further improvements are necessary, such as the integration of new algorithms and adjustments to handle material variation, aiming to enhance precision and flexibility in future industrial applications."
+    },
+    "authors": "DUVOISIN, C. V.",
+    "year": 2024,
+    "context": "Universidade Federal de Santa Catarina — Iniciação Científica",
+    "tags": ["visao-computacional", "moldes", "instrumentacao"]
+  },
+  {
+    "id": "livro-armadilhas-de-eletrons",
+    "title": {
+      "pt": "Armadilhas de Elétrons: Suas Curiosidades e Aplicações Físicas",
+      "en": "Electron Traps: Their Curiosities and Physical Applications"
+    },
+    "type": "book",
+    "abstract": {
+      "pt": "O livro sistematiza os fundamentos teóricos e a viabilidade prática da tecnologia de aprisionamento de elétrons, apoiando-se em princípios da física clássica e moderna — da garrafa de Leiden aos desenvolvimentos reconhecidos pelo Nobel de Física de 1989 — e explora a manipulação e o acúmulo de elétrons para gerar diferenças de potencial elétrico capazes de induzir acidificação ou alcalinização controlada em meios aquosos e sólidos. A partir desses princípios, propõe aplicações inovadoras em setores estratégicos: o agronegócio, pela eletroenergização da água; a segurança alimentar, pela eletroneutralização física de agrotóxicos sem alterar as propriedades organolépticas dos alimentos; a recuperação avançada de petróleo; e o tratamento eficiente de efluentes industriais na engenharia sanitária. Discute ainda o desenvolvimento de nanomateriais avançados e compostos de compactação nuclear para blindagem contra radiação ionizante e cósmica, além de temas interdisciplinares como hipóteses sobre a origem da vida por eletrocoacervados e a potencial aplicação terapêutica do aprisionamento de elétrons na neutralização de príons associados a doenças neurodegenerativas — apresentando a tecnologia como plataforma versátil para inovação tecnológica sustentável.",
+      "en": "This book systematizes the theoretical foundations and practical feasibility of electron trapping technology, drawing upon principles from both classical and modern physics, from the Leyden jar to developments recognized by the 1989 Nobel Prize in Physics, and explores the manipulation and accumulation of electrons to generate electric potential differences capable of inducing controlled acidification or alkalization in aqueous and solid media. Based on these principles, the book proposes innovative applications in strategic sectors such as agribusiness through water electro-energization, food safety via the physical electroneutralization of pesticides without altering the organoleptic properties of food products, enhanced oil recovery in the petroleum industry, and efficient treatment of industrial effluents in sanitary engineering. The work further discusses the development of advanced nanomaterials and nuclear-compaction compounds designed for shielding against ionizing and cosmic radiation, while also extending into interdisciplinary topics such as hypotheses on the origin of life through electro-coacervates and the potential therapeutic application of electron trapping technologies in the neutralization of prions associated with neurodegenerative diseases, ultimately presenting electron trapping technology as a versatile platform for sustainable technological innovation and scientific advancement."
+    },
+    "authors": "DUVOISIN, C. V.",
+    "year": 2021,
+    "publisher": "Novas Edições Acadêmicas",
+    "venue": "Chisinau",
+    "tags": ["eletroquimica", "materiais"]
+  },
+  {
+    "id": "patente-composto-bloqueador-radiacao",
+    "title": {
+      "pt": "Sistema e Método para Obtenção de um Composto Bloqueador de Radiação Cósmica, Nuclear e Eletromagnética, o Composto e Seu Uso",
+      "en": "System and Method for Obtaining a Cosmic, Nuclear and Electromagnetic Radiation Blocking Compound, the Compound Itself and Its Use"
+    },
+    "type": "patent",
+    "abstract": {
+      "pt": "A presente invenção refere-se a um sistema para obtenção de um composto bloqueador de radiação cósmica, nuclear e eletromagnética, compreendendo um reservatório de hidrogênio, um reservatório de hidrocarboneto, uma câmara de vácuo, uma fonte de energia de centelhamento com ao menos um centelhador para cátodo e um centelhador para ânodo, e uma fonte de energia de eletrólise com ao menos um centelhador para cátodo e um centelhador para ânodo. A invenção refere-se também ao método de obtenção do referido composto bloqueador de radiação, realizado por um sistema conforme a invenção, ao próprio composto obtido por esse método e sistema, e ao uso do composto conforme a invenção.",
+      "en": "The present invention relates to a system for obtaining a cosmic, nuclear and electromagnetic radiation blocking compound comprising a hydrogen reservoir, a hydrocarbon reservoir, a vacuum chamber, a sparking energy source with at least one sparker for a cathode and a sparker for an anode, and an electrolysis energy source with at least one sparker for a cathode and a sparker for an anode. The present invention also relates to a method for obtaining said radiation blocking compound carried out by a system according to the invention, to the compound itself obtained by said method and system, and to the use of the compound according to the invention."
+    },
+    "authors": "DUVOISIN, C. V.",
+    "year": 2020,
+    "patentOffice": "INPI — Instituto Nacional da Propriedade Industrial (Brasil)",
+    "patentStatus": {
+      "pt": "Depositada em 20/03/2020",
+      "en": "Filed on 20 March 2020"
+    },
+    "tags": ["materiais", "eletroquimica"]
+  }
+]

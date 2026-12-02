@@ -2,45 +2,149 @@
   "areas": [
     {
       "id": "computacao",
-      "label": { "pt": "Computação", "en": "Computing" },
+      "label": {
+        "pt": "Computação",
+        "en": "Computing"
+      },
       "color": "#ea580c",
       "subareas": [
-        { "id": "programacao", "label": { "pt": "Programação", "en": "Programming" } },
-        { "id": "ia-ml", "label": { "pt": "IA & Machine Learning", "en": "AI & Machine Learning" } },
-        { "id": "ciencia-dados", "label": { "pt": "Ciência de Dados", "en": "Data Science" } }
+        {
+          "id": "programacao",
+          "label": {
+            "pt": "Programação",
+            "en": "Programming"
+          }
+        },
+        {
+          "id": "ia-ml",
+          "label": {
+            "pt": "IA & Machine Learning",
+            "en": "AI & Machine Learning"
+          }
+        },
+        {
+          "id": "ciencia-dados",
+          "label": {
+            "pt": "Ciência de Dados",
+            "en": "Data Science"
+          }
+        },
+        {
+          "id": "visao-computacional",
+          "label": {
+            "pt": "Visão Computacional",
+            "en": "Computer Vision"
+          }
+        },
+        {
+          "id": "realidade-estendida",
+          "label": {
+            "pt": "Realidade Estendida",
+            "en": "Extended Reality"
+          }
+        }
       ]
     },
     {
       "id": "eletronica",
-      "label": { "pt": "Eletrônica", "en": "Electronics" },
+      "label": {
+        "pt": "Eletrônica",
+        "en": "Electronics"
+      },
       "color": "#ca8a04",
       "subareas": [
-        { "id": "kicad", "label": { "pt": "KiCad / PCB", "en": "KiCad / PCB" } },
+        {
+          "id": "kicad",
+          "label": {
+            "pt": "KiCad / PCB",
+            "en": "KiCad / PCB"
+          }
+        },
         {
           "id": "sistemas-embarcados",
-          "label": { "pt": "Sistemas Embarcados", "en": "Embedded Systems" }
+          "label": {
+            "pt": "Sistemas Embarcados",
+            "en": "Embedded Systems"
+          }
         },
-        { "id": "instrumentacao", "label": { "pt": "Instrumentação", "en": "Instrumentation" } }
+        {
+          "id": "instrumentacao",
+          "label": {
+            "pt": "Instrumentação",
+            "en": "Instrumentation"
+          }
+        }
       ]
     },
     {
       "id": "mecanica",
-      "label": { "pt": "Mecânica", "en": "Mechanical" },
+      "label": {
+        "pt": "Mecânica",
+        "en": "Mechanical"
+      },
       "color": "#78716c",
       "subareas": [
-        { "id": "cad", "label": { "pt": "CAD / Projeto Mecânico", "en": "CAD / Mechanical Design" } },
-        { "id": "moldes", "label": { "pt": "Moldes & Injeção", "en": "Molds & Injection" } }
+        {
+          "id": "cad",
+          "label": {
+            "pt": "CAD / Projeto Mecânico",
+            "en": "CAD / Mechanical Design"
+          }
+        },
+        {
+          "id": "moldes",
+          "label": {
+            "pt": "Moldes & Injeção",
+            "en": "Molds & Injection"
+          }
+        }
       ]
     },
     {
       "id": "robotica-automacao",
-      "label": { "pt": "Robótica & Automação", "en": "Robotics & Automation" },
+      "label": {
+        "pt": "Robótica & Automação",
+        "en": "Robotics & Automation"
+      },
       "color": "#b45309",
       "subareas": [
-        { "id": "robotica", "label": { "pt": "Robótica", "en": "Robotics" } },
+        {
+          "id": "robotica",
+          "label": {
+            "pt": "Robótica",
+            "en": "Robotics"
+          }
+        },
         {
           "id": "controle-automacao",
-          "label": { "pt": "Controle & Automação", "en": "Control & Automation" }
+          "label": {
+            "pt": "Controle & Automação",
+            "en": "Control & Automation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fisica-materiais",
+      "label": {
+        "pt": "Física & Materiais",
+        "en": "Physics & Materials"
+      },
+      "color": "#9a3412",
+      "subareas": [
+        {
+          "id": "materiais",
+          "label": {
+            "pt": "Materiais & Blindagem",
+            "en": "Materials & Shielding"
+          }
+        },
+        {
+          "id": "eletroquimica",
+          "label": {
+            "pt": "Eletroquímica",
+            "en": "Electrochemistry"
+          }
         }
       ]
     }
