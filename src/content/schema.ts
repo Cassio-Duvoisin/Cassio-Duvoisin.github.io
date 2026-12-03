@@ -200,6 +200,8 @@ export const profileSchema = z.object({
   bio: localizedString,
   location: localizedString,
   socials: z.array(socialSchema).default([]),
+  /** Shown on Home in this order. Hand-authored: Lattes levels can't express "C1" or a certificate. */
+  languages: z.array(z.object({ name: localizedString, level: localizedString })).default([]),
 });
 
 // --- Lattes-generated data (output of the parser) --------------------------

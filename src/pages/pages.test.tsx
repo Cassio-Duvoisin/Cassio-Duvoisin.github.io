@@ -33,6 +33,8 @@ describe('pages', () => {
     expect(screen.getByText('MasterMind')).toBeInTheDocument();
     // Education from the parsed Lattes CV (appears in the hero card + detail section)
     expect(screen.getAllByText('Universidade Federal de Santa Catarina').length).toBeGreaterThan(0);
+    // Languages come from profile.json, with the hand-written levels
+    expect(screen.getByText('Básico (J.TEST E-F)')).toBeInTheDocument();
   });
 
   it('Projetos renders curated featured projects', () => {

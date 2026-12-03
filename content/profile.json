@@ -15,5 +15,23 @@
     { "type": "github", "url": "https://github.com/Cassio-Duvoisin" },
     { "type": "email", "url": "mailto:cassioduvoisin@gmail.com" },
     { "type": "lattes", "url": "http://lattes.cnpq.br/7075674377712571" }
+  ],
+  "languages": [
+    {
+      "name": { "pt": "Inglês", "en": "English" },
+      "level": { "pt": "Avançado (C1)", "en": "Advanced (C1)" }
+    },
+    {
+      "name": { "pt": "Alemão", "en": "German" },
+      "level": { "pt": "Básico (A1)", "en": "Basic (A1)" }
+    },
+    {
+      "name": { "pt": "Japonês", "en": "Japanese" },
+      "level": { "pt": "Básico (J.TEST E-F)", "en": "Basic (J.TEST E-F)" }
+    },
+    {
+      "name": { "pt": "Português", "en": "Portuguese" },
+      "level": { "pt": "Fluente (nativo)", "en": "Fluent (native)" }
+    }
   ]
 }

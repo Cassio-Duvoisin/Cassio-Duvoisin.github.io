@@ -64,14 +64,14 @@ export default function Home() {
                 {localized(profile.location)}
               </dd>
             </div>
-            {lattes.languages.length > 0 && (
+            {profile.languages.length > 0 && (
               <div>
                 <dt className="text-xs uppercase tracking-wide text-neutral-500">
                   {t('home.languages')}
                 </dt>
                 <dd className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-neutral-600 dark:text-neutral-300">
-                  {lattes.languages.map((lang) => (
-                    <span key={lang.code}>{localized(lang.name)}</span>
+                  {profile.languages.map((lang) => (
+                    <span key={lang.name.en}>{localized(lang.name)}</span>
                   ))}
                 </dd>
               </div>
@@ -130,13 +130,13 @@ export default function Home() {
           </Section>
         )}
 
-        {lattes.languages.length > 0 && (
+        {profile.languages.length > 0 && (
           <Section title={t('home.languages')}>
             <ul className="space-y-3">
-              {lattes.languages.map((lang) => (
-                <li key={lang.code} className="flex items-center justify-between gap-4">
+              {profile.languages.map((lang) => (
+                <li key={lang.name.en} className="flex items-center justify-between gap-4">
                   <span className="font-medium">{localized(lang.name)}</span>
-                  <span className="text-sm text-neutral-500">{localized(lang.reading)}</span>
+                  <span className="text-sm text-neutral-500">{localized(lang.level)}</span>
                 </li>
               ))}
             </ul>
