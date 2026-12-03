@@ -89,6 +89,25 @@
         "pt": "Intermediário",
         "en": "Intermediate"
       }
+    },
+    {
+      "code": "JA",
+      "name": {
+        "pt": "Japonês",
+        "en": "Japanese"
+      },
+      "reading": {
+        "pt": "Básico",
+        "en": "Basic"
+      },
+      "speaking": {
+        "pt": "Básico",
+        "en": "Basic"
+      },
+      "writing": {
+        "pt": "Básico",
+        "en": "Basic"
+      }
     }
   ],
   "publications": []

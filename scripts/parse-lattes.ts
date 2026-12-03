@@ -47,6 +47,7 @@ const LANGUAGE_NAMES_EN: Record<string, string> = {
   ES: 'Spanish',
   FR: 'French',
   IT: 'Italian',
+  JA: 'Japanese',
 };
 
 /** Normalize empty strings to undefined. */
